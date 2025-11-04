@@ -12,7 +12,7 @@ function UpdateItemQuantity({ pizzaId, currentQuantity }) {
       >
         -
       </Button>
-      <span className="text-sm font-bold">{currentQuantity}</span>
+      <span className="text-sm font-medium">{currentQuantity}</span>
       <Button
         type="round"
         onClick={() => dispatch(increaseItemQuantity(pizzaId))}
